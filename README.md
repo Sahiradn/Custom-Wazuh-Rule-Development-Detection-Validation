@@ -52,6 +52,7 @@ Shows `Rule 100101` (Level `10`, MITRE **T1110**) configured with `frequency="3"
 
 *Ref 2: Simulated Failed SSH Authentication Attempts*
 <img width="765" height="433" alt="image" src="https://github.com/user-attachments/assets/a2413b2e-7c3c-4fb0-a559-acb4330eb4c4" />
+
 Simulates three consecutive failed SSH login attempts against `BEKI-Linux` (`192.168.183.129`) within the 120-second correlation window.
 
 
@@ -65,4 +66,5 @@ Illustrates the full detection-to-response chain on `BEKI-Linux`: initial authen
 
 *Ref 4: Alert Correlation Details (`Rule 100101`)*
 <img width="1856" height="841" alt="image" src="https://github.com/user-attachments/assets/7d1ff1af-df02-42b7-ab4f-683cf80d4a00" />
-Verifies `rule.id: 100101`, `rule.frequency: 3`, `rule.level: 10`, and `previous_output` logs (`Failed password for beki from 192.168.183.1`).
+
+Verifies `rule.id: 100101`, `rule.frequency: 3`, `rule.level: 10`, and `previous_output` logs showing failed SSH attempts from source IP `192.168.183.1` targeting `BEKI-Linux` (`192.168.183.129`).
